@@ -1,0 +1,265 @@
+[
+  {
+    "experiment_id": "EXP-0001-PYTEST-MODEL",
+    "timestamp": "2026-11-30T12:20:38.591109",
+    "model_name": "PyTest-Model",
+    "parameters": {
+      "n_estimators": 50
+    },
+    "metrics": {
+      "rmse": 18.2,
+      "mae": 14.1
+    },
+    "tags": {
+      "framework": "PredictMaint-Phase4"
+    }
+  },
+  {
+    "experiment_id": "EXP-0002-PYTEST-MODEL",
+    "timestamp": "2026-11-30T12:25:20.325351",
+    "model_name": "PyTest-Model",
+    "parameters": {
+      "n_estimators": 50
+    },
+    "metrics": {
+      "rmse": 18.2,
+      "mae": 14.1
+    },
+    "tags": {
+      "framework": "PredictMaint-Phase4"
+    }
+  },
+  {
+    "experiment_id": "EXP-0003-PYTEST-MODEL",
+    "timestamp": "2026-11-30T12:31:46.864561",
+    "model_name": "PyTest-Model",
+    "parameters": {
+      "n_estimators": 50
+    },
+    "metrics": {
+      "rmse": 18.2,
+      "mae": 14.1
+    },
+    "tags": {
+      "framework": "PredictMaint-Phase4"
+    }
+  },
+  {
+    "experiment_id": "EXP-0004-PYTEST-MODEL",
+    "timestamp": "2026-12-01T10:35:54.784305",
+    "model_name": "PyTest-Model",
+    "parameters": {
+      "n_estimators": 50
+    },
+    "metrics": {
+      "rmse": 18.2,
+      "mae": 14.1
+    },
+    "tags": {
+      "framework": "PredictMaint-Phase4"
+    }
+  },
+  {
+    "experiment_id": "EXP-0005-PYTEST-MODEL",
+    "timestamp": "2026-12-01T10:49:20.115164",
+    "model_name": "PyTest-Model",
+    "parameters": {
+      "n_estimators": 50
+    },
+    "metrics": {
+      "rmse": 18.2,
+      "mae": 14.1
+    },
+    "tags": {
+      "framework": "PredictMaint-Phase4"
+    }
+  },
+  {
+    "experiment_id": "EXP-0006-PYTORCH-LSTM",
+    "timestamp": "2026-12-01T10:50:20.050028",
+    "model_name": "PyTorch-LSTM",
+    "parameters": {
+      "epochs": 1,
+      "batch_size": 128,
+      "learning_rate": 0.003,
+      "sequence_length": 30
+    },
+    "metrics": {
+      "rmse": 20.55,
+      "mae": 16.05,
+      "nasa_score": 71974.66,
+      "final_train_loss": 4360.1143
+    },
+    "tags": {
+      "type": "Deep Learning"
+    }
+  },
+  {
+    "experiment_id": "EXP-0007-PYTORCH-LSTM",
+    "timestamp": "2026-12-01T10:55:42.733399",
+    "model_name": "PyTorch-LSTM",
+    "parameters": {
+      "epochs": 1,
+      "batch_size": 128,
+      "learning_rate": 0.003,
+      "sequence_length": 30
+    },
+    "metrics": {
+      "rmse": 20.95,
+      "mae": 14.89,
+      "nasa_score": 146898.33,
+      "final_train_loss": 4265.0484
+    },
+    "tags": {
+      "type": "Deep Learning"
+    }
+  },
+  {
+    "experiment_id": "EXP-0008-PYTEST-MODEL",
+    "timestamp": "2026-12-01T10:56:17.095035",
+    "model_name": "PyTest-Model",
+    "parameters": {
+      "n_estimators": 50
+    },
+    "metrics": {
+      "rmse": 18.2,
+      "mae": 14.1
+    },
+    "tags": {
+      "framework": "PredictMaint-Phase4"
+    }
+  },
+  {
+    "experiment_id": "EXP-0009-RANDOMFOREST-AUTORETRAIN",
+    "timestamp": "2026-12-01T11:03:42.749658",
+    "model_name": "RandomForest-AutoRetrain",
+    "parameters": {
+      "trigger": "DRIFT_THRESHOLD_EXCEEDED",
+      "baseline_split_cycle": 60,
+      "drifted_sensors": 14
+    },
+    "metrics": {
+      "rmse": 21.25,
+      "mae": 14.77,
+      "nasa_score": 177415.38,
+      "val_samples": 4792,
+      "train_samples": 19934
+    },
+    "tags": {
+      "phase": "Phase6-AutoRetrain",
+      "drift_status": "FLEET_DRIFT_DETECTED"
+    }
+  },
+  {
+    "experiment_id": "EXP-0010-PYTORCH-LSTM",
+    "timestamp": "2026-12-01T11:06:44.158780",
+    "model_name": "PyTorch-LSTM",
+    "parameters": {
+      "epochs": 1,
+      "batch_size": 128,
+      "learning_rate": 0.003,
+      "sequence_length": 30
+    },
+    "metrics": {
+      "rmse": 22.06,
+      "mae": 13.93,
+      "nasa_score": 188931.85,
+      "final_train_loss": 5114.2607
+    },
+    "tags": {
+      "type": "Deep Learning"
+    }
+  },
+  {
+    "experiment_id": "EXP-0011-PYTEST-MODEL",
+    "timestamp": "2026-12-01T11:07:19.926318",
+    "model_name": "PyTest-Model",
+    "parameters": {
+      "n_estimators": 50
+    },
+    "metrics": {
+      "rmse": 18.2,
+      "mae": 14.1
+    },
+    "tags": {
+      "framework": "PredictMaint-Phase4"
+    }
+  },
+  {
+    "experiment_id": "EXP-0012-RANDOMFOREST-AUTORETRAIN",
+    "timestamp": "2026-12-01T11:09:18.012111",
+    "model_name": "RandomForest-AutoRetrain",
+    "parameters": {
+      "trigger": "DRIFT_THRESHOLD_EXCEEDED",
+      "baseline_split_cycle": 60,
+      "drifted_sensors": 14
+    },
+    "metrics": {
+      "rmse": 21.25,
+      "mae": 14.77,
+      "nasa_score": 177415.38,
+      "val_samples": 4792,
+      "train_samples": 19934
+    },
+    "tags": {
+      "phase": "Phase6-AutoRetrain",
+      "drift_status": "FLEET_DRIFT_DETECTED"
+    }
+  },
+  {
+    "experiment_id": "EXP-0013-PYTORCH-LSTM",
+    "timestamp": "2026-12-01T11:37:49.081120",
+    "model_name": "PyTorch-LSTM",
+    "parameters": {
+      "epochs": 1,
+      "batch_size": 128,
+      "learning_rate": 0.003,
+      "sequence_length": 30
+    },
+    "metrics": {
+      "rmse": 21.18,
+      "mae": 14.72,
+      "nasa_score": 152260.57,
+      "final_train_loss": 4736.8353
+    },
+    "tags": {
+      "type": "Deep Learning"
+    }
+  },
+  {
+    "experiment_id": "EXP-0014-PYTEST-MODEL",
+    "timestamp": "2026-12-01T11:38:21.392888",
+    "model_name": "PyTest-Model",
+    "parameters": {
+      "n_estimators": 50
+    },
+    "metrics": {
+      "rmse": 18.2,
+      "mae": 14.1
+    },
+    "tags": {
+      "framework": "PredictMaint-Phase4"
+    }
+  },
+  {
+    "experiment_id": "EXP-0015-RANDOMFOREST-AUTORETRAIN",
+    "timestamp": "2026-12-01T11:40:23.494144",
+    "model_name": "RandomForest-AutoRetrain",
+    "parameters": {
+      "trigger": "DRIFT_THRESHOLD_EXCEEDED",
+      "baseline_split_cycle": 60,
+      "drifted_sensors": 14
+    },
+    "metrics": {
+      "rmse": 21.25,
+      "mae": 14.77,
+      "nasa_score": 177415.38,
+      "val_samples": 4792,
+      "train_samples": 19934
+    },
+    "tags": {
+      "phase": "Phase6-AutoRetrain",
+      "drift_status": "FLEET_DRIFT_DETECTED"
+    }
+  }
+]

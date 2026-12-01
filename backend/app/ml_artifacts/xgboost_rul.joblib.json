@@ -1,0 +1,27 @@
+{
+  "algorithm": "XGBoost",
+  "feature_count": 84,
+  "metrics": {
+    "rmse": 21.14,
+    "mae": 14.58,
+    "nasa_score": 163964.13,
+    "val_samples": 4792,
+    "train_samples": 19934
+  },
+  "active_sensors": [
+    "s2",
+    "s3",
+    "s4",
+    "s7",
+    "s8",
+    "s9",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s17",
+    "s20",
+    "s21"
+  ]
+}
